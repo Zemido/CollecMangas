@@ -374,6 +374,7 @@
             document.getElementById('orRadio').checked = true;
             document.getElementById('searchInput').value = '';
             document.getElementById('searchInput').placeholder = 'Chercher un manga...';
+            document.getElementById('searchInput').focus();
             currentMangas = [...mangas];
             currentMangas.sort((a, b) => a.id.localeCompare(b.id));
             populateGrid();

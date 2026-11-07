@@ -1155,14 +1155,14 @@
             "themes": ["Fantômes","Quotidien","École"],
             "author": ["Izumi Tomoki"],
             "editor": "Ototo",
-            "volumesVO": 13,
-            "volumesVF": 11,
+            "volumesVO": 14,
+            "volumesVF": 12,
             "status": "En cours",
             "synopsis": "Un jour, <b>Miko</b> découvre qu'existent en ce monde de nombreux êtres difformes et étranges qu'elle semble être la seule à apercevoir. Elle qui n'est par ailleurs qu'une jeune fille ordinaire prend alors son courage à deux mains pour accomplir l'impossible : faire comme si elle ne les voyait pas. Entre horreur et comédie, découvrez le quotidien terrifiant et pourtant si attachant de <b>Miko</b> !",
             "review": "",
             "mediums": ["Anime"],
-            "tomes": [1,1,1,1,1,1,1,2,1,2,1,0,0],
-            "nextRelease": "2026-02-27"
+            "tomes": [1,1,1,1,1,1,1,2,1,2,1,1,0,0],
+            "nextRelease": ""
         },
         {
             "category": "japanese",
