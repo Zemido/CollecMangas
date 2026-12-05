@@ -816,13 +816,13 @@
             "author": ["Yonezawa Honobu (Scénario)","Taskohna (Dessin)"],
             "editor": "VEGA-Dupuis",
             "volumesVO": 17,
-            "volumesVF": 8,
+            "volumesVF": 9,
             "status": "En cours",
             "synopsis": "<b>Hotaro</b>, jeune lycéen désinvolte, intègre le club de littérature de son école pour faire plaisir à sa sœur. Il va y rencontrer <b>Eru</b>, une élève dynamique dont la curiosité va l'amener à s'impliquer bien plus que prévu dans la vie de son établissement en résolvant de nombreux mystères...",
             "review": "",
             "mediums": ["Anime"],
-            "tomes": [1,1,1,1,1,1,1,1,0,0,0,0,0,0,0,0,0],
-            "nextRelease": "2026-12-04"
+            "tomes": [1,1,1,1,1,1,1,1,1,0,0,0,0,0,0,0,0],
+            "nextRelease": ""
         },
         {
             "category": "auto",
@@ -2091,14 +2091,14 @@
             "themes": ["Travail"],
             "author": ["Nanao Nanaki"],
             "editor": "Doki-Doki",
-            "volumesVO": 9,
-            "volumesVF": 4,
+            "volumesVO": 10,
+            "volumesVF": 5,
             "status": "En cours",
             "synopsis": "<b>Cléo</b>, mercenaire désabusé, ne rêve que de pouvoir mener une vie tranquille à la campagne. Mais sa dernière quête tourne au désastre. Il tombe nez à nez avec des brigands armés de Differlames, des épées aux pouvoirs démoniaques décuplant la puissance de ceux qui les possèdent.<br/>Sauvé in extremis par <b>Kohaku</b>, semi-humaine énigmatique, il découvre alors sa mort prophétisée... Mais cette dernière est bien décidée à le protéger. Sous ses apparences de petite fille, elle cache en fait une force aussi burlesque qu'implacable.<br/><br/>Et tous deux fuiront ainsi à travers un monde ravagé par la \"Guerre des Differlames\" en quête d'un havre de paix qu'ils tenteront tant bien que mal de mettre en place.",
             "review": "",
             "mediums": [],
-            "tomes": [1,1,1,1,0,0,0,0,0],
-            "nextRelease": "2026-12-02"
+            "tomes": [1,1,1,1,5,0,0,0,0,0],
+            "nextRelease": ""
         },
         {
             "category": "japanese",
